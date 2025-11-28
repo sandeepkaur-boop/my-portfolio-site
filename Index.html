@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <!-- Bootstrap CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <style>
+    /* Custom Styles */
+    .hero-section {
+      background: linear-gradient(to right, #007bff, #6610f2);
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid white;
+    }
+
+    .project-card img {
+      height: 180px;
+      object-fit: cover;
+    }
+    
+    footer {
+      background: #222;
+      color: white;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">My Portfolio</a>
+      <button
+        class="navbar-toggler"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <img src="78793[1].jpg" class="profile-img" alt="Profile Picture">
+      <h1 class="mt-4">Hi, I'm <b>Sandeep kaur</b></h1>
+      <p class="lead">Full Stack Developer | Web Designer | Freelancer</p>
+      <a href="#projects" class="btn btn-light mt-3">See My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container text-center">
+      <h2>About Me</h2>
+      <p class="lead">I am a passionate web developer with experience in HTML, CSS, JavaScript, React, and Bootstrap,Node.js,Express.js,Mongodb. I love building modern and responsive websites.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Skills</h2>
+      <div class="row text-center">
+        <div class="col-md-3 col-6 mb-3">
+          <div class="p-3 shadow">HTML</div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div class="p-3 shadow">CSS</div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div class="p-3 shadow">Bootstrap</div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div class="p-3 shadow">JavaScript</div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div class="p-3 shadow">React</div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div class="p-3 shadow">Node.Js</div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div class="p-3 shadow">Moongodb</div>
+        </div>
+        <div class="col-md-3 col-6 mb-3">
+          <div class="p-3 shadow">Express.js</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Projects</h2>
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-4">
+          <div class="card project-card shadow">
+            <img src="fitness.png" class="card-img-top" alt="Project 1">
+            <div class="card-body">
+              <h5 class="card-title">Project One</h5>
+              <p class="card-text">Project Description – Fitness Website Landing Page
+A responsive fitness landing page designed to promote gym services and membership plans. It features sections like hero banner, services, trainers, pricing, and contact form. The clean and modern layout motivates users to join the gym. Built using HTML, CSS, JavaScript, and Bootstrap.
+ <p>Technologies used include HTML5 for structure, CSS3 for styling, Boxicons for icons, and a responsive layout for better UX.</p>
+<a href="#" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="col-md-4">
+          <div class="card project-card shadow">
+            <img src="bootstrap.png" class="card-img-top" alt="Project 2">
+            <div class="card-body">
+              <h5 class="card-title">Project Two</h5>
+              <p class="card-text"> Project Description –This project is a responsive fashion and lifestyle website named “Carlton London”, built using HTML, CSS, Bootstrap, and Boxicons. It showcases products like makeup, bags, and jewelry, offering a clean layout and smooth browsing experience. The aim is to attract users and enhance online product visibility.</p>
+              <p>Technologies used: HTML5, CSS3, Bootstrap 5, Boxicons, and responsive design techniques to create a modern, user-friendly interface.</p>
+              <a href="#" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="col-md-4">
+          <div class="card project-card shadow">
+            <img src="Calculator.png" class="card-img-top" alt="Project 3">
+            <div class="card-body">
+              <h5 class="card-title">Project Three</h5>
+              <p class="card-text">Project Description  - This project is a basic calculator built using JavaScript, DOM manipulation, HTML, and CSS. It performs real-time calculations when buttons are clicked. The calculator handles addition, subtraction, multiplication, and division using JavaScript functions, providing an interactive and user-friendly interface for solving simple arithmetic operations..
+        <p>Technologies used: HTML for structure, CSS for styling, JavaScript for calculator logic, and Boxicons for button icons.</p>
+              </p>
+              <a href="#" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 4-->
+        <div class="col-md-4">
+          <div class="card project-card shadow">
+            <img src="BMI Calculator.png" class="card-img-top" alt="Project 4">
+            <div class="card-body">
+              <h5 class="card-title">Project Four</h5>
+              <p class="card-text">Project Description  - This BMI Calculator project is created using HTML, CSS, and JavaScript. Users can enter their height and weight to instantly calculate BMI. The result categorizes them as Underweight, Normal, Overweight, or Obese based on standard health parameters, providing a simple and interactive health assessment tool.</p>
+               <p​>BMI=Weight (kg)/​(Height (m))2​</p>
+              <p>Technologies used: HTML for webpage structure, CSS for styling and layout, and JavaScript for BMI calculation logic.</p>
+              <a href="#" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+        <!--Project 5-->
+        <div class="col-md-4">
+          <div class="card project-card shadow">
+            <img src="eshop.png" class="card-img-top" alt="Project 5">
+            <div class="card-body">
+              <h5 class="card-title">Project Five</h5>
+              <p class="card-text">Project Description  - The eShop Page is a dynamic React component that fetches product details from an API using useEffect and useParams. It displays product images, title, price, rating, description, and allows quantity selection. Features include Add to Cart, Wishlist, related products, and a sidebar with categories and tags, styled with Bootstrap.</p>
+<p>Technologies used: React JS for frontend, React Router for routing, Hooks for state/API, Bootstrap, CSS, JavaScript, Font Awesome for styling and functionality.</p>
+<a href="#" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+        <!--Project 6-->
+        <div class="col-md-4">
+          <div class="card project-card shadow">
+            <img src="adminpanel.png" class="card-img-top" alt="Project 6">
+            <div class="card-body">
+              <h5 class="card-title">Project Six</h5>
+              <p class="card-text">Project Description  - This Admin Dashboard is built using Node.js, Express.js, and EJS. It provides a responsive interface to monitor Users, Orders, Revenue, and Growth, and includes a Recent Orders table for real-time tracking. The dashboard offers a clean, professional design for efficient business management and data visualization.</p>
+              <p>Technologies used: Node.js for backend, Express.js for routing, EJS for dynamic HTML, Bootstrap, CSS, JavaScript, Icons for styling and functionality.</p>
+              <a href="#" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2>Contact Me</h2>
+      <p>Email: <b>gsandeepkaur1997@gmail.com</b></p>
+      <p>LinkedIn: <a href="#">Click Here</a></p>
+      <button class="btn btn-dark">Send Resume</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <p>© 2025 Your Name | All Rights Reserved</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
